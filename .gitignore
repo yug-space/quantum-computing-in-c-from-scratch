@@ -1,0 +1,5 @@
+qsim
+qsim_test
+*.o
+*.dSYM/
+.DS_Store
